@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-03" agent="malin-pos-generator" version="24.0.0" type="device">
+  <diagram name="DFD Level 0 — Context Diagram" id="dfd-l0">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_emp" value="ພະນັກງານ POS / Cashier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="80" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin" value="ຜູ້ດູແລລະບົບ (Admin)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="360" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cust" value="ລູກຄ້າ (Customer)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="640" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_supp" value="ຜູ້ສະໜອງ (Supplier)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="80" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tg" value="Telegram Bot" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="360" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p0" value="0&#xa;ລະບົບ POS Malin Store" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="540" y="320" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f0" value="ຂາຍ / ນັບເງິນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_emp" target="p0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f1" value="ໃບບິນ / ລາຍງານ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p0" target="e_emp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f2" value="ຈັດການຂໍ້ມູນ / ສິດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_admin" target="p0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f3" value="ລາຍງານ Dashboard" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p0" target="e_admin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f4" value="ສັ່ງສິນຄ້າ / ສະສົມຄະແນນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_cust" target="p0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f5" value="ໃບຮັບ / ຄະແນນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p0" target="e_cust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f6" value="ສິນຄ້າ + ໃບເກັບເງິນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_supp" target="p0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f7" value="ໃບສັ່ງຊື້ (PO)" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p0" target="e_supp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l0-f8" value="ການແຈ້ງເຕືອນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p0" target="e_tg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DFD Level 1 — Main Processes" id="dfd-l1">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_emp" value="ພະນັກງານ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin" value="Admin" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e_supp" value="Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="60" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="1.0&#xa;ຂາຍສິນຄ້າ&#xa;(Sales)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="40" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="2.0&#xa;ຈັດການສິນຄ້າ&#xa;(Product)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="220" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="3.0&#xa;ຈັດການສາງ&#xa;(Warehouse)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="400" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="4.0&#xa;ສັ່ງຊື້&#xa;(Purchase)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="40" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="5.0&#xa;ຂໍເບີກສິນຄ້າ&#xa;(Request)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="220" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="6.0&#xa;ຈັດການເງິນສົດ&#xa;(Cash Float)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="400" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" value="7.0&#xa;ຄືນເງິນ&#xa;(Refund)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="580" width="130" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sale" value="D1 | tb_sale_item" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="600" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_prod" value="D2 | tb_item_product" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="220" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_stock" value="D3 | tb_warehouse_stock" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="400" width="180" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_po" value="D4 | tb_purchase" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="40" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_cash" value="D5 | tb_cash_float" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="580" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f0" value="ລາຍການຂາຍ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_emp" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f1" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p1" target="d_sale">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f2" value="ຫັກ stock" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p1" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f3" value="ເພີ່ມ/ແກ້ໄຂ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_admin" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f4" value="CRUD" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p2" target="d_prod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f5" value="ປັບ stock" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p3" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f6" value="ສິນຄ້າ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_supp" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f7" value="ບັນທຶກ PO" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p4" target="d_po">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f8" value="ຮັບເຂົ້າ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p4" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f9" value="ໂອນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p5" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f10" value="ເງິນສົດເຂົ້າ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p1" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f11" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p6" target="d_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f12" value="ຄືນເງິນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p7" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-l1-f13" value="ອັບເດດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p7" target="d_sale">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DFD Level 2 — Sale Flow" id="dfd-sale">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_emp" value="ພະນັກງານ Cashier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cust" value="ລູກຄ້າ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="520" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p11" value="1.1&#xa;ສະແກນ/ເລືອກສິນຄ້າ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p12" value="1.2&#xa;ຄິດໄລ່ລາຄາ+VAT+ສ່ວນຫຼຸດ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="60" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p13" value="1.3&#xa;ຮັບຊຳລະເງິນ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="880" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p14" value="1.4&#xa;ຫັກສະຕັອກ + ສະສົມຄະແນນ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="300" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p15" value="1.5&#xa;ພິມໃບບິນ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="880" y="300" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d_prod" value="D2 | tb_item_product" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="300" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_price" value="D6 | tb_products_sale_price" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="480" width="200" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sale" value="D1 | tb_sale_item + detail" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="480" width="200" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_stock" value="D3 | tb_warehouse_stock" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="480" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_pts" value="D7 | tb_points_transaction" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="620" width="200" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f0" value="ເລືອກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_emp" target="p11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f1" value="ດຶງຂໍ້ມູນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p11" target="d_prod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f2" value="ລາຍການ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p11" target="p12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f3" value="ດຶງລາຄາ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p12" target="d_price">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f4" value="ຍອດລວມ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p12" target="p13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f5" value="ສຳເລັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p13" target="p14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f6" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p14" target="d_sale">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f7" value="ຫັກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p14" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f8" value="ສະສົມຄະແນນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p14" target="d_pts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f9" value="ຂໍ້ມູນບິນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p14" target="p15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-sale-f10" value="ໃບບິນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p15" target="e_cust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DFD Level 2 — Purchase Order Flow" id="dfd-po">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_admin" value="Admin/ຈັດຊື້" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_supp" value="Supplier" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p41" value="4.1&#xa;ສ້າງ PO (draft)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p42" value="4.2&#xa;ອະນຸມັດ PO" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p43" value="4.3&#xa;ຮັບສິນຄ້າ (GRN)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p44" value="4.4&#xa;ຊຳລະເງິນ Supplier" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="300" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d_po" value="D4 | tb_purchase" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="280" y="300" width="180" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_grn" value="D8 | tb_purchase_receipt" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="800" y="300" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_stock" value="D3 | tb_warehouse_stock" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="800" y="460" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_log" value="D9 | tb_purchase_status_log" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="540" y="460" width="210" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_pay" value="D10 | tb_purchase_payment" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="280" y="460" width="200" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f0" value="ລາຍການ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_admin" target="p41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f1" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p41" target="d_po">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f2" value="ສົ່ງອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p41" target="p42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f3" value="log" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p42" target="d_log">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f4" value="ສົ່ງ PO" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p42" target="e_supp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f5" value="ສິນຄ້າ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_supp" target="p43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f6" value="ບັນທຶກ GRN" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p43" target="d_grn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f7" value="ເພີ່ມ stock" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p43" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f8" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p44" target="d_pay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-po-f9" value="ອັບເດດ balance" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p44" target="d_po">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DFD Level 2 — Stock Request Flow" id="dfd-req">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_branch" value="ສາງສາຂາ (ຜູ້ຮ້ອງ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_wh" value="ສາງໃຫຍ່ (ຜູ້ຈ່າຍ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p51" value="5.1&#xa;ສ້າງຄຳຂໍເບີກ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p52" value="5.2&#xa;ອະນຸມັດ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p53" value="5.3&#xa;ຈັດ/Pick ສິນຄ້າ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p54" value="5.4&#xa;ຮັບສິນຄ້າ + ໂອນ stock" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="300" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="d_req" value="D11 | tb_request" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="280" y="300" width="180" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_reqd" value="D12 | tb_request_detail" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="300" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_stock" value="D3 | tb_warehouse_stock" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="540" y="480" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_mov" value="D13 | tb_stock_movement" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="280" y="480" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f0" value="ລາຍການຂໍ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_branch" target="p51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f1" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p51" target="d_req">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f2" value="detail" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p51" target="d_reqd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f3" value="ສົ່ງອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p51" target="p52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f4" value="ອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p52" target="p53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f5" value="ຈ່າຍສິນຄ້າ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_wh" target="p53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f6" value="ສິນຄ້າ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p53" target="p54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f7" value="ໂອນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p54" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f8" value="log ການເຄື່ອນໄຫວ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p54" target="d_mov">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-req-f9" value="ຮັບເຂົ້າ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p54" target="e_branch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DFD Level 2 — Refund Flow" id="dfd-refund">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_cust" value="ລູກຄ້າ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_emp" value="ພະນັກງານ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mgr" value="ຜູ້ຈັດການ (ອະນຸມັດ)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="520" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p71" value="7.1&#xa;ຮ້ອງຂໍຄືນເງິນ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p72" value="7.2&#xa;ກວດ + ອະນຸມັດ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p73" value="7.3&#xa;ຄືນເງິນ + ຄືນ stock" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="300" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sale" value="D1 | tb_sale_item" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="320" y="300" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_ref" value="D14 | tb_refund + detail" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="840" y="60" width="200" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_stock" value="D3 | tb_warehouse_stock" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="840" y="300" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_cash" value="D5 | tb_cash_float" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="840" y="460" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f0" value="ຂໍຄືນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_cust" target="p71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f1" value="ສ້າງລາຍການ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_emp" target="p71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f2" value="ດຶງບິນເດີມ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p71" target="d_sale">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f3" value="ສົ່ງອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p71" target="p72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f4" value="ອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_mgr" target="p72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f5" value="ດຳເນີນການ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p72" target="p73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f6" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p73" target="d_ref">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f7" value="ຄືນ stock" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p73" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f8" value="ຫັກເງິນສົດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p73" target="d_cash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-refund-f9" value="ຄືນເງິນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p73" target="e_cust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DFD Level 2 — Cash Float Flow" id="dfd-cash">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_emp" value="ພະນັກງານ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mgr" value="ຜູ້ຈັດການ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p61" value="6.1&#xa;ເປີດກະ (Open)&#xa;ນັບເງິນ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p62" value="6.2&#xa;ທຸລະກຳລະຫວ່າງກະ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="60" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p63" value="6.3&#xa;ຂໍ Topup / Cash Drop" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="280" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p64" value="6.4&#xa;ປິດກະ (Close)&#xa;ກວດສ່ວນຕ່າງ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="60" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="d_float" value="D5 | tb_cash_float" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="300" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_count" value="D15 | tb_cash_count" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="280" width="180" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_txn" value="D16 | tb_cash_transaction" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="460" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_alert" value="D17 | tb_cash_alert_log" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="460" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f0" value="ນັບເງິນເປີດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_emp" target="p61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f1" value="ສ້າງ float" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p61" target="d_float">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f2" value="ບັນທຶກນັບ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p61" target="d_count">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f3" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p62" target="d_txn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f4" value="ຂໍອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p63" target="e_mgr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f5" value="ອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_mgr" target="p63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f6" value="log" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p63" target="d_txn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f7" value="ປິດ + ສ່ວນຕ່າງ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p64" target="d_float">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f8" value="ນັບປິດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p64" target="d_count">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-cash-f9" value="ແຈ້ງເຕືອນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p64" target="d_alert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="DFD Level 2 — Stock Take Flow" id="dfd-stocktake">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_staff" value="ພະນັກງານນັບ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mgr" value="ຜູ້ຈັດການ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p81" value="8.1&#xa;ສ້າງຮອບນັບ&#xa;(Stock Take)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p82" value="8.2&#xa;ນັບຕົວຈິງ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="60" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p83" value="8.3&#xa;ປຽບທຽບ + ຫາສ່ວນຕ່າງ" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="60" width="150" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p84" value="8.4&#xa;ປັບປຸງ stock (Adjust)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="300" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="d_st" value="D18 | tb_stock_take" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="280" y="300" width="170" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_std" value="D19 | tb_stock_take_detail" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="300" width="200" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_stock" value="D3 | tb_warehouse_stock" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="540" y="480" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_mov" value="D13 | tb_stock_movement" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=1;right=0;fillColor=#ffffff;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="280" y="480" width="190" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f0" value="ເລີ່ມ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_staff" target="p81">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f1" value="ບັນທຶກ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p81" target="d_st">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f2" value="ລາຍການນັບ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p81" target="p82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f3" value="ບັນທຶກຈຳນວນ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p82" target="d_std">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f4" value="ຂໍ້ມູນນັບ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p82" target="p83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f5" value="ດຶງ system qty" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p83" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f6" value="ສ່ວນຕ່າງ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p83" target="p84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f7" value="ອະນຸມັດ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="e_mgr" target="p84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f8" value="ປັບປຸງ" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p84" target="d_stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-stocktake-f9" value="log adjust" style="endArrow=classic;html=1;fontSize=11;rounded=0;" edge="1" parent="1" source="p84" target="d_mov">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

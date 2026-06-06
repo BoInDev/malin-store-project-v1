@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html, body, * {
+    font-family: "Noto Sans Lao", ui-sans-serif, system-ui, sans-serif !important;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  body {
+    color: #1C274C;
+    background: #ffffff;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply mx-auto w-full px-4 sm:px-8 xl:px-0 max-w-[1390px];
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-blue px-6 py-3 font-medium text-white transition hover:bg-blue-dark disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-blue px-6 py-3 font-medium text-blue transition hover:bg-blue hover:text-white disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-dark px-6 py-3 font-medium text-white transition hover:bg-dark-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-red px-6 py-3 font-medium text-white transition hover:bg-red-dark;
+  }
+
+  .input-field {
+    @apply w-full rounded-md border border-gray-3 bg-white px-4 py-2.5 text-dark outline-none transition placeholder:text-dark-5 focus:border-blue;
+  }
+
+  .label-field {
+    @apply mb-1.5 block text-sm font-medium text-dark;
+  }
+
+  .section-title {
+    @apply mb-2 flex items-center gap-2.5 font-medium text-dark;
+  }
+
+  .product-card {
+    @apply relative rounded-lg bg-white shadow-1 transition-all hover:shadow-3;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Swiper custom styles */
+.swiper-pagination-bullet {
+  background: #C3CEF6 !important;
+  opacity: 1 !important;
+}
+.swiper-pagination-bullet-active {
+  background: #3C50E0 !important;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  color: #3C50E0 !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F3F5F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #BBBEC9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8D93A5;
+}

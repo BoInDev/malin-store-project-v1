@@ -1,0 +1,48 @@
+{
+  "name": "pos-malin-store-backend",
+  "version": "1.0.0",
+  "description": "POS Malin Store Backend API - Node.js + Express + Sequelize + MySQL",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "pos",
+    "malin",
+    "store",
+    "api"
+  ],
+  "author": "Malin Store",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/noto-sans-lao": "^5.2.8",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "hpp": "^0.2.3",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.30.1",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.12.0",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.67.0",
+    "nodemailer": "^8.0.7",
+    "pdfkit": "^0.18.0",
+    "sequelize": "^6.37.5",
+    "socket.io": "^4.8.3",
+    "ttf2woff2": "^8.0.1",
+    "uuid": "^11.0.5",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
